@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="2">
+
+    <!-- Banner (上半部分) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <ImageView
+            android:src="@drawable/img_main_banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:alpha="0.8" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#66000000"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/banner_text"
+            android:textColor="@android:color/white"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- 按钮区域 (下半部分) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 第一行 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+            <ImageButton
+                android:id="@+id/btn_facilities"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/img_btn_facilities"
+                android:background="@drawable/btn_selector"
+                android:scaleType="fitCenter"
+                android:padding="20dp"
+                android:onClick="onFacilitiesClick"/>
+            <Space android:layout_width="16dp" android:layout_height="match_parent"/>
+            <ImageButton
+                android:id="@+id/btn_events"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/img_btn_events"
+                android:background="@drawable/btn_selector"
+                android:scaleType="fitCenter"
+                android:padding="20dp"
+                android:onClick="onEventsClick"/>
+        </LinearLayout>
+
+        <!-- 标签行 1 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="10dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Facilities"/>
+            <Space android:layout_width="16dp" android:layout_height="wrap_content"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Events"/>
+        </LinearLayout>
+
+        <!-- 第二行 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+            <ImageButton
+                android:id="@+id/btn_clubs"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/img_btn_clubs"
+                android:background="@drawable/btn_selector"
+                android:scaleType="fitCenter"
+                android:padding="20dp"
+                android:onClick="onClubsClick"/>
+            <Space android:layout_width="16dp" android:layout_height="match_parent"/>
+            <ImageButton
+                android:id="@+id/btn_support"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/img_btn_support"
+                android:background="@drawable/btn_selector"
+                android:scaleType="fitCenter"
+                android:padding="20dp"
+                android:onClick="onSupportClick"/>
+        </LinearLayout>
+
+        <!-- 标签行 2 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Clubs"/>
+            <Space android:layout_width="16dp" android:layout_height="wrap_content"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Support"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
